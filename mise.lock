@@ -65,7 +65,11 @@ url_api = "https://api.github.com/repos/nubjs/nub/releases/assets/507734620"
 [[tools.hk]]
 version = "1.58.1"
 backend = "aqua:jdx/hk"
-specifiers = ["latest"]
+specifiers = ["1.58.1"]
+unsupported_platforms = [
+    "macos-x64",
+    "macos-x64-baseline",
+]
 
 [tools.hk."platforms.linux-arm64"]
 checksum = "sha256:0972e05774ea3651fd521676c1bc6411333fe4404beb4a48067e10b54dfd1b4d"

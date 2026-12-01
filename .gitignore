@@ -14,3 +14,8 @@ src/components.d.ts
 .eslintcache
 playwright-report/
 test-results/
+
+# Keep skills locally, sync skills with skills-lock.json
+.agents/skills
+.claude/skills
+
